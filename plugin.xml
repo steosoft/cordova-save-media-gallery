@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plugin xmlns:android="http://schemas.android.com/apk/res/android" xmlns="http://www.phonegap.com/ns/plugins/1.0" id="cordova-save-media-gallery" version="0.0.1">
+
+
+  <name>saveMediaGallery</name>
+
+  <description>This plugin allows you to save base64 data as a png/jpg image into the device Android Gallery compressing also the image if needed or to copy video from path to Android Gallery.</description>
+  <author>Alejandro Gomez - agommor@gmail.com</author>
+  <author>Tommy-Carlos Williams - tommy@devgeeks.org</author>
+  <author>Simba Zhang - solderzzc@gmail.com</author>
+  <author>StefanoMagrassi - stefano.magrassi@gmail.com</author>
+  <author>Adam Wieckowski - adam.wieckowski@steosoft.pl</author>
+  <keywords>base64,png,jpg,mp4,compressionsave,canvas,image,video,photo library,video library</keywords>
+
+  <license>MIT</license>
+
+  <js-module name="saveMediaGallery" src="www/saveMediaGallery.js">
+    <clobbers target="cordova.saveMediaGallery"/>
+  </js-module>
+
+  <!-- android -->
+  <platform name="android">
+    <source-file src="src/android/SaveMediaGallery.java" target-dir="src/com/agomezmoron/SaveMediaGallery"/>
+
+    <config-file parent="/*" target="AndroidManifest.xml">
+      <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+      <uses-permission android:name="android.permission.DELETE_CACHE_FILES"/>
+    </config-file>
+
+    <config-file parent="/*" target="res/xml/config.xml">
+      <feature name="SaveMediaGallery">
+        <param name="android-package" value="com.agomezmoron.saveMediaGallery.SaveMediaGallery"/>
+      </feature>
+    </config-file>
+  </platform>
+</plugin>

@@ -1,0 +1,80 @@
+{
+  "name": "cordova-save-media-gallery",
+  "version": "0.0.1",
+  "description": "Cordova plugin to save base64 data as a png/jpg image into the device and applying compression if needed or to copy video from path to Android Gallery",
+  "license": "MIT",
+  "scripts": {
+    "lint": "eslint www/saveMediaGallery.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/steosoft/cordova-save-media-gallery.git"
+  },
+  "bugs": {
+    "url": "https://github.com/steosoft/cordova-save-media-gallery/issues"
+  },
+  "engines": [
+    {
+      "cordova": ">=3.0.0"
+    },
+    {
+      "node": ">=0.12"
+    }
+  ],
+  "cordova": {
+    "id": "cordova-save-media-gallery",
+    "platforms": [
+      "android"
+    ]
+  },
+  "keywords": [
+    "image",
+    "video",
+    "base64",
+    "save",
+    "png",
+    "jpg",
+    "mp4",
+    "video library",
+    "photo library",
+    "gallery",
+    "ecosystem:cordova",
+    "cordova-android"
+  ],
+  "author": {
+    "name": "Alejandro Gomez",
+    "email": "agommor@gmail.com",
+    "url": "http://github.com/agomezmoron"
+  },
+  "contributors": [
+    {
+      "name": "Ignacio Gonzalez",
+      "email": "natete981@gmail.com",
+      "url": "http://github.com/agomezmoron"
+    },
+    {
+      "name": "StefanoMagrassi",
+      "email": "stefano.magrassi@gmail.com",
+      "url": "http://thinkwritedone.com"
+    },
+    {
+      "name": "Simba Zhang",
+      "email": "solderzzc@gmail.com",
+      "url": "http://www.tiegushi.com"
+    },
+    {
+      "name": "Bastian Meier",
+      "email": "post@bastianmeier.de",
+      "url": "http://github.com/bastian-meie"
+    },
+    {
+      "name": "Adam Wieckowski",
+      "email": "adam.wieckowski@steosoft.pl",
+      "url": "http://github.com/steosoft"
+    }
+  ],
+  "devDependencies": {
+    "eslint": "1.10.3",
+    "nodemsg": "1.0.0"
+  }
+}
